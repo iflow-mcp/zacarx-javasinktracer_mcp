@@ -1,0 +1,4 @@
+[2026-02-12 15:01:27] [INFO] 开始分析项目
+[2026-02-12 15:01:31] [SUCCESS] 项目类型确认: Python MCP服务端项目
+[2026-02-12 15:01:41] [SUCCESS] 创建pyproject.toml, 包名: iflow-mcp_zacarx-javasinktracer_mcp
+[2026-02-12 15:02:16] [SUCCESS] 本地测试成功, 获取到6个工具: build_callgraph, find_vulnerabilities, analyze_vulnerability_chain, extract_method_code, list_sink_rules, get_project_statistics
